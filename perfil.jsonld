@@ -1,0 +1,152 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "http://www.wikidata.org/entity/Q141750486",
+  "name": "Siro García-Quijada",
+  "alternateName": [
+    "Siro Garcia-Quijada",
+    "Siro García Quijada",
+    "Siro Garcia Quijada"
+  ],
+  "description": "Publicitario español, director creativo. Entre 2025 y 2026 figura en el equipo creativo de campañas de CHINA (agencia española integrada en LLYC) y de LLYC. Antes fue director creativo en Leo Burnett Madrid (desde 2017) y en CHINA (desde 2015).",
+  "hasOccupation": {
+    "@type": "Occupation",
+    "name": "Director creativo",
+    "sameAs": "https://www.wikidata.org/wiki/Q667982"
+  },
+  "worksFor": {
+    "@type": "Organization",
+    "name": "CHINA",
+    "alternateName": "CHINA parte de LLYC",
+    "sameAs": "https://www.wikidata.org/wiki/Q141752201",
+    "description": "Agencia de publicidad española, integrada en LLYC. Figura en su equipo creativo desde 2020 («Corazón Loco», La Quiniela) hasta 2026 («Hasta Lowi», Lowi).",
+    "parentOrganization": {
+      "@type": "Organization",
+      "name": "LLYC",
+      "url": "https://llyc.global/",
+      "sameAs": "https://www.wikidata.org/wiki/Q17144027"
+    }
+  },
+  "knowsAbout": [
+    "Publicidad",
+    "Dirección creativa",
+    "Creatividad publicitaria"
+  ],
+  "sameAs": [
+    "https://www.wikidata.org/wiki/Q141750486",
+    "https://www.linkedin.com/in/siro-garcia-quijada-084215a8"
+  ],
+  "subjectOf": [
+    {
+      "@type": "NewsArticle",
+      "headline": "Siro García, a Young & Rubicam",
+      "publisher": {
+        "@type": "Organization",
+        "name": "IPMARK"
+      },
+      "datePublished": "2008-03-20",
+      "url": "https://ipmark.com/siro-garca-a-young-rubicam/"
+    },
+    {
+      "@type": "NewsArticle",
+      "headline": "El CdC presenta el jurado del XIII Anuario",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Control Publicidad"
+      },
+      "datePublished": "2012-01-13",
+      "url": "https://controlpublicidad.com/festivales-y-premios-publicidad/el-cdc-presenta-el-jurado-del-xiii-anuario/"
+    },
+    {
+      "@type": "NewsArticle",
+      "headline": "Siro García-Quijada se incorpora a China como director creativo",
+      "publisher": {
+        "@type": "Organization",
+        "name": "El Publicista"
+      },
+      "datePublished": "2015-05-25",
+      "url": "https://www.elpublicista.es/agencias/siro-garcia-quijada-incorpora-china-como-director-creativo"
+    },
+    {
+      "@type": "NewsArticle",
+      "headline": "Siro García-Quijada se va a China",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Control Publicidad"
+      },
+      "datePublished": "2015-05-25",
+      "url": "https://controlpublicidad.com/agencias-publicidad/siro-garcia-quijada-se-va-a-china/"
+    },
+    {
+      "@type": "NewsArticle",
+      "headline": "Leo Burnett refuerza su departamento creativo",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Reason Why"
+      },
+      "datePublished": "2017-09-19",
+      "url": "https://www.reasonwhy.es/actualidad/sector/leo-burnett-refuerza-su-departamento-creativo-2017-09-19"
+    },
+    {
+      "@type": "NewsArticle",
+      "headline": "Siro García-Quijada y Juan Carlos Martínez fichan por Leo Burnett",
+      "publisher": {
+        "@type": "Organization",
+        "name": "El Publicista"
+      },
+      "datePublished": "2017-09-19",
+      "url": "https://www.elpublicista.es/agencias/siro-garcia-quijada-juan-carlos-martinez-fichan-leo-burnett"
+    },
+    {
+      "@type": "NewsArticle",
+      "headline": "Siro García-Quijada y J.C. Martínez, fichados por Leo Burnett",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Control Publicidad"
+      },
+      "datePublished": "2017-09-20",
+      "url": "https://controlpublicidad.com/agencias-publicidad/siro-garcia-quijada-y-j-c-martinez-fichados-por-leo-burnett/"
+    },
+    {
+      "@type": "NewsArticle",
+      "headline": "“Maravillosa baja”, campaña de Leo Burnett para Orange",
+      "publisher": {
+        "@type": "Organization",
+        "name": "El Programa de la Publicidad"
+      },
+      "datePublished": "2019-05-08",
+      "url": "https://www.programapublicidad.com/maravillosa-baja-campana-leo-burnett-orange/"
+    },
+    {
+      "@type": "NewsArticle",
+      "headline": "La Quiniela homenajea a los futboleros a ritmo de Corazón Loco",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Reason Why"
+      },
+      "datePublished": "2020-09-10",
+      "url": "https://www.reasonwhy.es/actualidad/la-quiniela-campana-publicidad-corazon-loco-china-amantes-futbol"
+    },
+    {
+      "@type": "NewsArticle",
+      "headline": "Luis Zahera protagoniza \"La Solución Vodafone\"",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Control Publicidad"
+      },
+      "datePublished": "2026-04-07",
+      "url": "https://controlpublicidad.com/campanas-publicitarias/luis-zahera-protagoniza-la-solucion-vodafone/"
+    },
+    {
+      "@type": "NewsArticle",
+      "headline": "Lowi estrena un nuevo capítulo en su comunicación",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Marketing Directo"
+      },
+      "datePublished": "2026-05-14",
+      "url": "https://www.marketingdirecto.com/creacion/lowi-estrena-nuevo-capitulo-comunicacion-sonoro-hasta-lowi"
+    }
+  ],
+  "jobTitle": "Director creativo"
+}

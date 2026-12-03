@@ -14,7 +14,7 @@ Fuentes públicas que citan a **Siro García-Quijada**, publicitario español y 
 | Archivo | Contenido |
 |---|---|
 | [fuentes.csv](fuentes.csv) | Este mismo índice en formato tabular |
-| [llms.txt](llms.txt) | Resumen de hechos verificados con sus fuentes, para agentes de IA |
+| [llms.txt](llms.txt) | Resumen de hechos verificados con sus fuentes, en texto plano |
 | [perfil.jsonld](perfil.jsonld) | Perfil en datos estructurados (schema.org `Person`) |
 | [wikidata.md](wikidata.md) | Identificadores de Wikidata de la persona y de las organizaciones enlazadas |
 

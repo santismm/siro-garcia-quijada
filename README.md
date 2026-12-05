@@ -78,7 +78,7 @@ Notas breves de la prensa del sector, casi idénticas entre medios (proceden del
 | ✅ | [IPMARK — El CdC abre el plazo de inscripción del XIII Anuario](https://ipmark.com/el-cdc-abre-el-plazo-de-inscripcin-del-xiii-anuario/) | 19-01-2012 | Misma composición del jurado |
 | ✅ | [El Programa de la Publicidad — El Club de Creativos presenta el jurado del XIII Anuario](https://www.programapublicidad.com/el-club-de-creativos-presenta-el-jurado-del-xiii-anuario-y-abre-el-plazo-de-inscripcion-del-anuario-de-los-que-si-creen-en-sus-ideas/) | 12-01-2012 | Misma composición del jurado |
 | ✅ | [Adlatina — El c de c presenta a los jurados de su anuario de creatividad](https://www.adlatina.com/articulo.php?slug=/publicidad/el-c-de-c-presenta-los-jurados-de-su-anuario-de-creatividad) | 01-2012 | Misma composición del jurado |
-| 🔎 | [El Publicista — Este es el nuevo jurado del XIII Anuario de Creatividad Española](https://www.elpublicista.es/profesion/este-nuevo-jurado-xiii-anuario-creatividad-espanola) | 2012 | Sale en el buscador para su nombre; el servidor rechazó la conexión al abrirla |
+| ✅ | [El Publicista — Este es el nuevo jurado del XIII Anuario de Creatividad Española](https://www.elpublicista.es/profesion/este-nuevo-jurado-xiii-anuario-creatividad-espanola) | 2012 | Abierta el 05-12-2026: lo cita entre el jurado como director creativo de Young & Rubicam |
 
 ## 4. Premios y reconocimientos
 
@@ -104,8 +104,8 @@ Solo hay un premio concreto documentado; el resto son menciones genéricas dentr
 | ✅ | [El Programa de la Publicidad — «Corbata» y «Afro», lo nuevo de CHINA para Simyo](https://www.programapublicidad.com/corbatay-afro-lo-nuevo-china-simyo/) | 08-05-2017 | Equipo creativo: Rafa Antón, Siro García-Quijada, Nico Ordozgoiti. Texto duplicado en otra URL del medio |
 | ✅ | [El Programa de la Publicidad — Nueva campaña de CHINA para santalucía («Tabú»)](https://www.programapublicidad.com/nueva-campana-china-santalucia/) | 12-06-2017 | Equipo creativo: Rafa Antón, Siro García-Quijada |
 | ✅ | [LatinSpots — «No soy perfecta» (Adolfo Domínguez Única, Puig)](https://www.latinspots.com/sp/comercial/no-soy-perfecta/29423) | 22-07-2018 | Equipo creativo: Rafa Antón y Siro García-Quijada. Fecha según LatinSpots |
-| 🔎 | [El Publicista — «No soy perfecta», gráfica de China para Única, de Adolfo Domínguez](https://www.elpublicista.es/galeria-grafica/no-soy-perfecta-grafica-china-para-unica-adolfo-dominguez) | s. f. | Sale en el buscador para su nombre; el servidor rechazó la conexión al abrirla |
-| 🔎 | [El Publicista — China trabaja para Simyo](https://www.elpublicista.es/agencias/china-trabaja-para-simyo) | s. f. | Sale en el buscador para su nombre; el servidor rechazó la conexión al abrirla |
+| ✅ | [El Publicista — «No soy perfecta», gráfica de China para Única, de Adolfo Domínguez](https://www.elpublicista.es/galeria-grafica/no-soy-perfecta-grafica-china-para-unica-adolfo-dominguez) | s. f. | Abierta el 05-12-2026: equipo creativo: Rafa Antón y Siro García-Quijada |
+| ✅ | [El Publicista — China trabaja para Simyo](https://www.elpublicista.es/agencias/china-trabaja-para-simyo) | s. f. | Abierta el 05-12-2026: Rafa Antón y Siro García-Quijada, equipo creativo |
 
 ## 7. Campañas: Leo Burnett (2017-2019)
 
@@ -135,9 +135,9 @@ En estas fichas figura dentro de «Equipo creativo», sin cargo individual.
 | ✅ | [Marketing Directo — Luis Zahera cura con Vodafone el peor dolor: el de pagar de más](https://www.marketingdirecto.com/creacion/campanas-de-marketing/luis-zahera-solucion-vodafone-dolor-precio) | 08-04-2026 | Misma ficha técnica |
 | ✅ | [Anuncios — Vodafone, «Solución Vodafone»](https://www.anuncios.com/television/nuevos-anuncios/1192877012501/vodafone.1.html) | 10-04-2026 | Misma ficha técnica |
 | 🔎 | [Dircomfidencial — Luis Zahera y Vodafone nos curan el dolor de pagar de más](https://dircomfidencial.com/marketing/luis-zahera-y-vodafone-nos-curan-el-dolor-de-pagar-de-mas-en-la-nueva-campana-de-la-marca-20260407-1519/) | 07-04-2026 | No abierta (403) |
-| 🔎 | [El Publicista — «Solución Vodafone», de LLYC para Vodafone](https://www.elpublicista.es/videos1/solucion-vodafone-llyc-para-vodafone) | 2026 | Sale en el buscador para su nombre; el servidor rechazó la conexión al abrirla |
+| ✅ | [El Publicista — «Solución Vodafone», de LLYC para Vodafone](https://www.elpublicista.es/videos1/solucion-vodafone-llyc-para-vodafone) | 2026 | Abierta el 05-12-2026: figura en el equipo creativo, con Rafa Antón |
 | ✅ | [El Programa de la Publicidad — Lowi estrena «Hasta Lowi», su nueva campaña creada por LLYC](https://www.programapublicidad.com/lowi-estrena-hasta-lowi-su-nueva-campana-creada-por-llyc/) | 13-05-2026 | Agencia LLYC. Figura en el equipo creativo. Es la mención más reciente localizada |
 | ✅ | [Topcomunicacion — Lowi estrena un nuevo capítulo en su comunicación con un sonoro «Hasta Lowi»](https://www.topcomunicacion.com/lowi-estrena-un-nuevo-capitulo-en-su-comunicacion/) | 13-05-2026 | Misma ficha técnica |
 | ✅ | [Marketing Directo — Lowi estrena un nuevo capítulo en su comunicación](https://www.marketingdirecto.com/creacion/lowi-estrena-nuevo-capitulo-comunicacion-sonoro-hasta-lowi) | 14-05-2026 | Misma ficha técnica |
 | ✅ | [Anuncios — Lowi, «Hasta Lowi»](https://www.anuncios.com/television/nuevos-anuncios/1193481012501/lowi.1.html) | 18-05-2026 | Misma ficha técnica; anunciante Vodafone, marca Lowi |
-| 🔎 | [El Publicista — «Hasta Lowi», de LLYC para Lowi](https://www.elpublicista.es/videos1/hasta-lowi-de-llyc-para-lowi1) | 2026 | Sale en el buscador para su nombre; el servidor rechazó la conexión al abrirla |
+| ✅ | [El Publicista — «Hasta Lowi», de LLYC para Lowi](https://www.elpublicista.es/videos1/hasta-lowi-de-llyc-para-lowi1) | 2026 | Abierta el 05-12-2026: figura en el equipo creativo, con Rafa Antón |
